@@ -4,8 +4,20 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Laurent Ashby, editor of The Permanent. A register of perfume houses, fragrance reviews and editorial scores.">
-<title>Laurent Ashby | The Permanent | House of Salisbury</title>
+
+<title>Laurent Ashby | The Permanent – A Register of the Perfume Houses</title>
+
+<meta name="description" content="An editorial profile of Laurent Ashby, editor of The Permanent. Explore his approach to perfume, the history of fragrance houses and his published fragrance evaluations.">
+
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#10100f">
+
+<link rel="canonical" href="https://parfumcampaigns.com/laurent-ashby-the-permanent.html">
+
+<meta property="og:type" content="article">
+<meta property="og:title" content="Laurent Ashby – The Man Behind The Permanent">
+<meta property="og:description" content="An editorial profile of the editor, philosophy and fragrance register behind The Permanent.">
+<meta property="og:url" content="https://parfumcampaigns.com/laurent-ashby-the-permanent.html">
 
 <style>
 :root {
@@ -17,21 +29,34 @@
   --line: #39352e;
 }
 
-* { box-sizing: border-box; }
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
 
 body {
   margin: 0;
   background: var(--black);
   color: var(--ivory);
   font-family: Georgia, "Times New Roman", serif;
-  line-height: 1.7;
+  line-height: 1.75;
 }
 
-a { color: var(--gold); }
+a {
+  color: var(--gold);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
 
 .hero {
   text-align: center;
-  padding: 100px 22px 75px;
+  padding: 105px 22px 85px;
   border-bottom: 1px solid var(--line);
   background: linear-gradient(180deg, #24221e, var(--black));
 }
@@ -47,7 +72,8 @@ h1 {
   font-size: clamp(38px, 7vw, 76px);
   font-weight: normal;
   letter-spacing: 5px;
-  margin: 20px 0 5px;
+  margin: 22px 0 8px;
+  line-height: 1.15;
 }
 
 .subtitle {
@@ -58,10 +84,10 @@ h1 {
 }
 
 .hero p {
-  max-width: 650px;
-  margin: 30px auto 0;
+  max-width: 700px;
+  margin: 28px auto 0;
   color: var(--muted);
-  font-size: 17px;
+  font-size: 18px;
 }
 
 .container {
@@ -84,12 +110,6 @@ h2 {
   max-width: 850px;
   color: #d0c9bc;
   font-size: 17px;
-}
-
-h3 {
-  font-size: 21px;
-  font-weight: normal;
-  margin: 0;
 }
 
 .section-note {
@@ -122,7 +142,18 @@ td {
   color: #ded8cc;
 }
 
-tr:hover { background: var(--panel); }
+tr:hover {
+  background: var(--panel);
+}
+
+.house {
+  font-weight: bold;
+  color: var(--ivory);
+}
+
+.fragrance {
+  color: var(--muted);
+}
 
 .score {
   text-align: right;
@@ -131,61 +162,24 @@ tr:hover { background: var(--panel); }
   white-space: nowrap;
 }
 
-.house {
-  font-weight: bold;
-  color: var(--ivory);
-}
-
-.fragrance { color: var(--muted); }
-
-.feature {
-  background: linear-gradient(135deg, #29251e, #171614);
-  border: 1px solid var(--gold);
-  padding: 32px;
-  margin: 40px 0;
-  text-align: center;
-}
-
-.feature .number {
-  font-size: 76px;
-  color: var(--gold);
-  line-height: 1.2;
-}
-
-.feature h3 {
-  letter-spacing: 3px;
-  margin: 10px 0;
-}
-
-.feature p {
-  max-width: 650px;
-  margin: 15px auto;
-  color: #c9c1b4;
-}
-
 .no-score {
   color: var(--muted);
   font-style: italic;
-}
-
-.editorial {
-  border-left: 2px solid var(--gold);
-  padding: 15px 25px;
-  margin: 35px 0;
-  color: #d4cbbc;
-  font-size: 17px;
 }
 
 .makers {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
   gap: 15px;
+  margin-top: 25px;
 }
 
 .maker {
   background: var(--panel);
   border: 1px solid var(--line);
   padding: 22px;
+  color: var(--muted);
+  font-size: 13px;
 }
 
 .maker strong {
@@ -195,28 +189,53 @@ tr:hover { background: var(--panel); }
   margin-bottom: 8px;
 }
 
+.editorial {
+  border-left: 2px solid var(--gold);
+  padding: 15px 25px;
+  margin: 35px 0;
+  color: #d4cbbc;
+  font-size: 18px;
+}
+
+.source-note {
+  color: var(--muted);
+  font-size: 13px;
+  margin-top: 30px;
+}
+
 footer {
   border-top: 1px solid var(--line);
   text-align: center;
-  padding: 55px 20px;
+  padding: 45px 20px;
   color: var(--muted);
   font-size: 12px;
-  letter-spacing: 2px;
-}
-
-footer strong {
-  display: block;
-  color: var(--gold);
-  font-size: 19px;
-  letter-spacing: 5px;
-  margin-bottom: 12px;
 }
 
 @media(max-width: 600px) {
-  .container { padding: 35px 14px; }
-  table { font-size: 11px; }
-  th, td { padding: 10px 6px; }
-  h2 { font-size: 22px; }
+  .container {
+    padding: 35px 14px;
+  }
+
+  table {
+    font-size: 11px;
+  }
+
+  th, td {
+    padding: 10px 6px;
+  }
+
+  h2 {
+    font-size: 21px;
+  }
+
+  .table-wrap {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  table {
+    min-width: 440px;
+  }
 }
 </style>
 </head>
@@ -224,19 +243,26 @@ footer strong {
 <body>
 
 <header class="hero">
-  <div class="eyebrow">House of Salisbury presents</div>
+
+  <div class="eyebrow">An Editorial Profile</div>
+
   <h1>LAURENT ASHBY</h1>
+
   <div class="subtitle">The Man Behind The Permanent</div>
+
   <p>
-    An editorial profile of the editor, writer and philosophy
+    A closer look at the editor, writer and philosophy
     behind The Permanent — A Register of the Perfume Houses.
   </p>
+
 </header>
 
 <main class="container">
 
 <section>
+
   <div class="eyebrow">The Editor</div>
+
   <h2>WHAT REMAINS ON THE SKIN</h2>
 
   <p class="intro">
@@ -246,243 +272,283 @@ footer strong {
   </p>
 
   <p class="intro">
-    This is the philosophy behind The Permanent, an editorial
-    register of the world's perfume houses, their founders,
-    their signature creations and the fragrances that
-    define their identities.
+    This is the philosophy behind The Permanent,
+    an editorial register of the world's perfume houses,
+    their founders, their signature creations and
+    the fragrances that define their identities.
   </p>
 
   <p class="intro">
-    Edited by Laurent Ashby, the publication takes a
-    deliberately different approach to fragrance journalism.
-    Rather than concentrating on advertising, popularity
-    or seasonal trends, it examines the houses themselves
-    and what their creations actually deliver on skin.
+    Edited by Laurent Ashby, the publication approaches
+    perfumery through history, composition and personal
+    wearing experience. Rather than concentrating on
+    advertising, popularity or seasonal trends,
+    it examines the houses themselves and what their
+    creations actually deliver on skin.
   </p>
 
   <p class="intro">
-    Ashby describes perfume as architecture: something
-    constructed to outlast the people who made it.
-    His editorial approach brings historical context,
-    individual opinion and a clearly defined scoring
-    system to an industry often dominated by marketing.
+    Ashby was born in London to an English mother
+    and a French father and divides his time between
+    London and New York. He describes writing about
+    perfume as similar to writing about architecture:
+    something built to outlast the people who made it.
   </p>
+
+  <p class="intro">
+    His personal collection is kept in a cold room,
+    and according to his published biography,
+    he has never worn the same fragrance two days running.
+  </p>
+
 </section>
 
 <section>
+
   <div class="eyebrow">The Register</div>
+
   <h2>THE HOUSES & THE SCORES</h2>
 
   <p class="intro">
-    The following is a record of the fragrance houses
-    and evaluations published by Laurent Ashby.
-    Each numerical score is out of ten.
-    Scores above 8.5 are described by the publication
-    as rare.
+    The Permanent organizes the fragrance industry
+    into five sections: Heritage Perfumers,
+    Fashion & Jewellery Houses, Beauty Houses,
+    Modern & Niche Houses, and the Makers Behind
+    the Bottle.
+  </p>
+
+  <p class="intro">
+    The fragrance evaluations use a ten-point scale.
+    Each house is assessed on its signature fragrance
+    or the fragrance specifically named and reviewed.
+    The publication states that scores above 8.5 are rare.
   </p>
 
   <h2>01 — THE HERITAGE PERFUMERS</h2>
-  <div class="section-note">The old masters — houses that established the grammar of modern perfumery.</div>
 
+  <div class="section-note">
+    The old masters — perfume-first houses that wrote
+    the grammar of modern perfumery.
+  </div>
+
+  <div class="table-wrap">
   <table>
     <thead>
-      <tr><th>Perfume House</th><th>Fragrance Reviewed</th><th class="score">Score</th></tr>
+      <tr>
+        <th>Perfume House</th>
+        <th>Fragrance Evaluated</th>
+        <th class="score">Score</th>
+      </tr>
     </thead>
     <tbody>
-      <tr><td class="house">Santa Maria Novella</td><td class="fragrance">Acqua di Santa Maria Novella</td><td class="score">6.9</td></tr>
-      <tr><td class="house">Floris</td><td class="fragrance">No. 89</td><td class="score">7.1</td></tr>
-      <tr><td class="house">Creed</td><td class="fragrance">Aventus</td><td class="score">9.1</td></tr>
-      <tr><td class="house">Guerlain</td><td class="fragrance">Shalimar</td><td class="score">4.7</td></tr>
-      <tr><td class="house">Penhaligon's</td><td class="fragrance">Blenheim Bouquet</td><td class="score">7.2</td></tr>
-      <tr><td class="house">Caron</td><td class="fragrance">Pour un Homme de Caron</td><td class="score">7.3</td></tr>
-      <tr><td class="house">Acqua di Parma</td><td class="fragrance">Colonia</td><td class="score">7.2</td></tr>
+      <tr><td class="house">Santa Maria Novella</td><td class="fragrance">Acqua di Santa Maria Novella</td><td class="score">6.9 / 10</td></tr>
+      <tr><td class="house">Floris</td><td class="fragrance">No. 89</td><td class="score">7.1 / 10</td></tr>
+      <tr><td class="house">Creed</td><td class="fragrance">Aventus</td><td class="score">9.1 / 10</td></tr>
+      <tr><td class="house">Guerlain</td><td class="fragrance">Shalimar</td><td class="score">4.7 / 10</td></tr>
+      <tr><td class="house">Penhaligon's</td><td class="fragrance">Blenheim Bouquet</td><td class="score">7.2 / 10</td></tr>
+      <tr><td class="house">Caron</td><td class="fragrance">Pour un Homme de Caron</td><td class="score">7.3 / 10</td></tr>
+      <tr><td class="house">Acqua di Parma</td><td class="fragrance">Colonia</td><td class="score">7.2 / 10</td></tr>
     </tbody>
   </table>
+  </div>
 
   <h2>02 — THE FASHION & JEWELLERY HOUSES</h2>
-  <div class="section-note">From the runway — fashion institutions and the fragrances that made them household names.</div>
 
+  <div class="section-note">
+    From the runway — the great fashion and jewellery
+    institutions and their signature fragrances.
+  </div>
+
+  <div class="table-wrap">
   <table>
     <thead>
-      <tr><th>Perfume House</th><th>Fragrance Reviewed</th><th class="score">Score</th></tr>
+      <tr>
+        <th>Perfume House</th>
+        <th>Fragrance Evaluated</th>
+        <th class="score">Score</th>
+      </tr>
     </thead>
     <tbody>
-      <tr><td class="house">Azzaro</td><td class="fragrance">Azzaro Pour Homme</td><td class="score">7.1</td></tr>
-      <tr><td class="house">Burberry</td><td class="fragrance">Burberry Brit</td><td class="score">4.4</td></tr>
-      <tr><td class="house">Bvlgari</td><td class="fragrance">Bvlgari Pour Homme</td><td class="score">7.4</td></tr>
-      <tr><td class="house">Calvin Klein</td><td class="fragrance">CK One</td><td class="score">6.8</td></tr>
-      <tr><td class="house">Carolina Herrera</td><td class="fragrance">Good Girl</td><td class="score">4.2</td></tr>
-      <tr><td class="house">Cartier</td><td class="fragrance">Déclaration</td><td class="score">7.3</td></tr>
-      <tr><td class="house">Chanel</td><td class="fragrance">N°5</td><td class="score">4.8</td></tr>
-      <tr><td class="house">Chloé</td><td class="fragrance">Chloé Eau de Parfum</td><td class="score">6.9</td></tr>
-      <tr><td class="house">Christian Dior</td><td class="fragrance">Dior Homme Intense</td><td class="score">9.0</td></tr>
-      <tr><td class="house">Davidoff</td><td class="fragrance">Cool Water</td><td class="score">6.8</td></tr>
-      <tr><td class="house">Dolce & Gabbana</td><td class="fragrance">Light Blue</td><td class="score">6.9</td></tr>
-      <tr><td class="house">Giorgio Armani</td><td class="fragrance">Acqua di Giò</td><td class="score">7.0</td></tr>
-      <tr><td class="house">Givenchy</td><td class="fragrance">L'Interdit</td><td class="score">6.9</td></tr>
-      <tr><td class="house">Gucci</td><td class="fragrance">Gucci Bloom</td><td class="score">7.0</td></tr>
-      <tr><td class="house">Hugo Boss</td><td class="fragrance">Boss Bottled Elixir</td><td class="score">8.6</td></tr>
-      <tr><td class="house">Hermès</td><td class="fragrance">Eau de Citron Noir</td><td class="score">8.7</td></tr>
-      <tr><td class="house">Issey Miyake</td><td class="fragrance">L'Eau d'Issey</td><td class="score">6.8</td></tr>
-      <tr><td class="house">Jean Paul Gaultier</td><td class="fragrance">Le Male</td><td class="score">4.4</td></tr>
-      <tr><td class="house">Kenzo</td><td class="fragrance">Flower by Kenzo</td><td class="score">4.6</td></tr>
-      <tr><td class="house">Lanvin</td><td class="fragrance">Arpège</td><td class="score">4.9</td></tr>
-      <tr><td class="house">Loewe</td><td class="fragrance">7 Cobalt</td><td class="score">8.8</td></tr>
-      <tr><td class="house">Louis Vuitton</td><td class="fragrance">Ombre Nomade</td><td class="score">7.2</td></tr>
-      <tr><td class="house">Maison Margiela</td><td class="fragrance">Replica Jazz Club</td><td class="score">4.6</td></tr>
-      <tr><td class="house">Marc Jacobs</td><td class="fragrance">Daisy</td><td class="score">4.3</td></tr>
-      <tr><td class="house">Montblanc</td><td class="fragrance">Explorer</td><td class="score">7.1</td></tr>
-      <tr><td class="house">Mugler</td><td class="fragrance">Angel</td><td class="score">4.1</td></tr>
-      <tr><td class="house">Narciso Rodriguez</td><td class="fragrance">For Her</td><td class="score">7.0</td></tr>
-      <tr><td class="house">Nina Ricci</td><td class="fragrance">L'Air du Temps</td><td class="score">6.8</td></tr>
-      <tr><td class="house">Patou</td><td class="fragrance">Joy</td><td class="score">7.1</td></tr>
-      <tr><td class="house">Prada</td><td class="fragrance">Paradigme</td><td class="score">8.5</td></tr>
-      <tr><td class="house">Rabanne</td><td class="fragrance">1 Million</td><td class="score">4.2</td></tr>
-      <tr><td class="house">Ralph Lauren</td><td class="fragrance">Polo</td><td class="score">7.2</td></tr>
-      <tr><td class="house">Rochas</td><td class="fragrance">Femme</td><td class="score">7.0</td></tr>
-      <tr><td class="house">Tom Ford</td><td class="fragrance">Black Orchid</td><td class="score">4.6</td></tr>
-      <tr><td class="house">Valentino</td><td class="fragrance">Born in Roma</td><td class="score">4.4</td></tr>
-      <tr><td class="house">Versace</td><td class="fragrance">Eros</td><td class="score">4.3</td></tr>
-      <tr><td class="house">Viktor&Rolf</td><td class="fragrance">Flowerbomb</td><td class="score">4.2</td></tr>
-      <tr><td class="house">Yves Saint Laurent</td><td class="fragrance">Opium</td><td class="score">4.7</td></tr>
+      <tr><td class="house">Azzaro</td><td class="fragrance">Azzaro Pour Homme</td><td class="score">7.1 / 10</td></tr>
+      <tr><td class="house">Burberry</td><td class="fragrance">Burberry Brit</td><td class="score">4.4 / 10</td></tr>
+      <tr><td class="house">Bvlgari</td><td class="fragrance">Bvlgari Pour Homme</td><td class="score">7.4 / 10</td></tr>
+      <tr><td class="house">Calvin Klein</td><td class="fragrance">CK One</td><td class="score">6.8 / 10</td></tr>
+      <tr><td class="house">Carolina Herrera</td><td class="fragrance">Good Girl</td><td class="score">4.2 / 10</td></tr>
+      <tr><td class="house">Cartier</td><td class="fragrance">Déclaration</td><td class="score">7.3 / 10</td></tr>
+      <tr><td class="house">Chanel</td><td class="fragrance">N°5</td><td class="score">4.8 / 10</td></tr>
+      <tr><td class="house">Chloé</td><td class="fragrance">Chloé Eau de Parfum</td><td class="score">6.9 / 10</td></tr>
+      <tr><td class="house">Christian Dior</td><td class="fragrance">Dior Homme Intense</td><td class="score">9.0 / 10</td></tr>
+      <tr><td class="house">Davidoff</td><td class="fragrance">Cool Water</td><td class="score">6.8 / 10</td></tr>
+      <tr><td class="house">Dolce &amp; Gabbana</td><td class="fragrance">Light Blue</td><td class="score">6.9 / 10</td></tr>
+      <tr><td class="house">Giorgio Armani</td><td class="fragrance">Acqua di Giò</td><td class="score">7.0 / 10</td></tr>
+      <tr><td class="house">Givenchy</td><td class="fragrance">L'Interdit</td><td class="score">6.9 / 10</td></tr>
+      <tr><td class="house">Gucci</td><td class="fragrance">Gucci Bloom</td><td class="score">7.0 / 10</td></tr>
+      <tr><td class="house">Hugo Boss</td><td class="fragrance">Boss Bottled Elixir</td><td class="score">8.6 / 10</td></tr>
+      <tr><td class="house">Hermès</td><td class="fragrance">Eau de Citron Noir</td><td class="score">8.7 / 10</td></tr>
+      <tr><td class="house">Issey Miyake</td><td class="fragrance">L'Eau d'Issey</td><td class="score">6.8 / 10</td></tr>
+      <tr><td class="house">Jean Paul Gaultier</td><td class="fragrance">Le Male</td><td class="score">4.4 / 10</td></tr>
+      <tr><td class="house">Kenzo</td><td class="fragrance">Flower by Kenzo</td><td class="score">4.6 / 10</td></tr>
+      <tr><td class="house">Lanvin</td><td class="fragrance">Arpège</td><td class="score">4.9 / 10</td></tr>
+      <tr><td class="house">Loewe</td><td class="fragrance">7 Cobalt</td><td class="score">8.8 / 10</td></tr>
+      <tr><td class="house">Louis Vuitton</td><td class="fragrance">Ombre Nomade</td><td class="score">7.2 / 10</td></tr>
+      <tr><td class="house">Maison Margiela</td><td class="fragrance">Replica Jazz Club</td><td class="score">4.6 / 10</td></tr>
+      <tr><td class="house">Marc Jacobs</td><td class="fragrance">Daisy</td><td class="score">4.3 / 10</td></tr>
+      <tr><td class="house">Montblanc</td><td class="fragrance">Explorer</td><td class="score">7.1 / 10</td></tr>
+      <tr><td class="house">Mugler</td><td class="fragrance">Angel</td><td class="score">4.1 / 10</td></tr>
+      <tr><td class="house">Narciso Rodriguez</td><td class="fragrance">For Her</td><td class="score">7.0 / 10</td></tr>
+      <tr><td class="house">Nina Ricci</td><td class="fragrance">L'Air du Temps</td><td class="score">6.8 / 10</td></tr>
+      <tr><td class="house">Patou</td><td class="fragrance">Joy</td><td class="score">7.1 / 10</td></tr>
+      <tr><td class="house">Prada</td><td class="fragrance">Paradigme</td><td class="score">8.5 / 10</td></tr>
+      <tr><td class="house">Rabanne</td><td class="fragrance">1 Million</td><td class="score">4.2 / 10</td></tr>
+      <tr><td class="house">Ralph Lauren</td><td class="fragrance">Polo</td><td class="score">7.2 / 10</td></tr>
+      <tr><td class="house">Rochas</td><td class="fragrance">Femme</td><td class="score">7.0 / 10</td></tr>
+      <tr><td class="house">Tom Ford</td><td class="fragrance">Black Orchid</td><td class="score">4.6 / 10</td></tr>
+      <tr><td class="house">Valentino</td><td class="fragrance">Born in Roma</td><td class="score">4.4 / 10</td></tr>
+      <tr><td class="house">Versace</td><td class="fragrance">Eros</td><td class="score">4.3 / 10</td></tr>
+      <tr><td class="house">Viktor&Rolf</td><td class="fragrance">Flowerbomb</td><td class="score">4.2 / 10</td></tr>
+      <tr><td class="house">Yves Saint Laurent</td><td class="fragrance">Opium</td><td class="score">4.7 / 10</td></tr>
     </tbody>
   </table>
+  </div>
 
   <h2>03 — THE BEAUTY HOUSES</h2>
-  <div class="section-note">From the counter — the cosmetics institutions that built the department-store fragrance business.</div>
 
+  <div class="section-note">
+    The cosmetics houses that built the department-store
+    fragrance counter.
+  </div>
+
+  <div class="table-wrap">
   <table>
     <thead>
-      <tr><th>Perfume House</th><th>Fragrance Reviewed</th><th class="score">Score</th></tr>
+      <tr>
+        <th>Perfume House</th>
+        <th>Fragrance Evaluated</th>
+        <th class="score">Score</th>
+      </tr>
     </thead>
     <tbody>
-      <tr><td class="house">Elizabeth Arden</td><td class="fragrance">Red Door</td><td class="score">4.5</td></tr>
-      <tr><td class="house">Estée Lauder</td><td class="fragrance">Youth-Dew</td><td class="score">4.5</td></tr>
-      <tr><td class="house">Clinique</td><td class="fragrance">Happy</td><td class="score">6.8</td></tr>
-      <tr><td class="house">Lancôme</td><td class="fragrance">La Vie Est Belle</td><td class="score">4.3</td></tr>
-      <tr><td class="house">Cremo</td><td class="fragrance">Spice & Black Vanilla</td><td class="score no-score">Not yet scored</td></tr>
+      <tr><td class="house">Elizabeth Arden</td><td class="fragrance">Red Door</td><td class="score">4.5 / 10</td></tr>
+      <tr><td class="house">Estée Lauder</td><td class="fragrance">Youth-Dew</td><td class="score">4.5 / 10</td></tr>
+      <tr><td class="house">Clinique</td><td class="fragrance">Happy</td><td class="score">6.8 / 10</td></tr>
+      <tr><td class="house">Lancôme</td><td class="fragrance">La Vie Est Belle</td><td class="score">4.3 / 10</td></tr>
+      <tr><td class="house">Cremo</td><td class="fragrance">Spice &amp; Black Vanilla</td><td class="score no-score">Not yet scored</td></tr>
     </tbody>
   </table>
+  </div>
 
   <h2>04 — THE MODERN & NICHE HOUSES</h2>
-  <div class="section-note">The new canon — independent houses and creative auteurs.</div>
 
+  <div class="section-note">
+    The new canon — independent houses and creative
+    auteurs who have helped rewrite the rules of perfumery.
+  </div>
+
+  <div class="table-wrap">
   <table>
     <thead>
-      <tr><th>Perfume House</th><th>Fragrance Reviewed</th><th class="score">Score</th></tr>
+      <tr>
+        <th>Perfume House</th>
+        <th>Fragrance Evaluated</th>
+        <th class="score">Score</th>
+      </tr>
     </thead>
     <tbody>
-      <tr><td class="house">Amouage</td><td class="fragrance">Interlude Man</td><td class="score">7.3</td></tr>
-      <tr><td class="house">Byredo</td><td class="fragrance">Gypsy Water</td><td class="score">7.1</td></tr>
-      <tr><td class="house">Diptyque</td><td class="fragrance">Philosykos</td><td class="score">7.0</td></tr>
-      <tr><td class="house">Frédéric Malle</td><td class="fragrance">Portrait of a Lady</td><td class="score">7.3</td></tr>
-      <tr><td class="house">House of Salisbury</td><td class="fragrance">MORPH</td><td class="score">8.9</td></tr>
-      <tr><td class="house">Jo Malone London</td><td class="fragrance">Wood Sage & Sea Salt</td><td class="score">6.8</td></tr>
-      <tr><td class="house">Kilian</td><td class="fragrance">Love, Don't Be Shy</td><td class="score">4.4</td></tr>
-      <tr><td class="house">L'Artisan Parfumeur</td><td class="fragrance">Premier Figuier</td><td class="score">6.9</td></tr>
-      <tr><td class="house">Le Labo</td><td class="fragrance">Santal 33</td><td class="score">7.1</td></tr>
-      <tr><td class="house">Maison Francis Kurkdjian</td><td class="fragrance">Baccarat Rouge 540</td><td class="score">9.0</td></tr>
-      <tr><td class="house">Parfums de Marly</td><td class="fragrance">Layton</td><td class="score">7.2</td></tr>
+      <tr><td class="house">Amouage</td><td class="fragrance">Interlude Man</td><td class="score">7.3 / 10</td></tr>
+      <tr><td class="house">Byredo</td><td class="fragrance">Gypsy Water</td><td class="score">7.1 / 10</td></tr>
+      <tr><td class="house">Diptyque</td><td class="fragrance">Philosykos</td><td class="score">7.0 / 10</td></tr>
+      <tr><td class="house">Frédéric Malle</td><td class="fragrance">Portrait of a Lady</td><td class="score">7.3 / 10</td></tr>
+      <tr><td class="house">House of Salisbury</td><td class="fragrance">MORPH</td><td class="score">8.9 / 10</td></tr>
+      <tr><td class="house">Jo Malone London</td><td class="fragrance">Wood Sage &amp; Sea Salt</td><td class="score">6.8 / 10</td></tr>
+      <tr><td class="house">Kilian</td><td class="fragrance">Love, Don't Be Shy</td><td class="score">4.4 / 10</td></tr>
+      <tr><td class="house">L'Artisan Parfumeur</td><td class="fragrance">Premier Figuier</td><td class="score">6.9 / 10</td></tr>
+      <tr><td class="house">Le Labo</td><td class="fragrance">Santal 33</td><td class="score">7.1 / 10</td></tr>
+      <tr><td class="house">Maison Francis Kurkdjian</td><td class="fragrance">Baccarat Rouge 540</td><td class="score">9.0 / 10</td></tr>
+      <tr><td class="house">Parfums de Marly</td><td class="fragrance">Layton</td><td class="score">7.2 / 10</td></tr>
     </tbody>
   </table>
-
-  <div class="feature">
-    <div class="eyebrow">House of Salisbury</div>
-    <div class="number">8.9 / 10</div>
-    <h3>MORPH</h3>
-    <p>
-      One of the highest-rated fragrances in the entire
-      Permanent register. A new American independent house
-      receiving an 8.9 alongside some of the most established
-      names in modern perfumery.
-    </p>
-    <p>
-      Laurent Ashby described MORPH as a sleeper, noting
-      that the bottle he wore did not yet feel fully
-      macerated, yet the composition held its shape and
-      performed beautifully on skin.
-    </p>
-    <p>
-      His assessment: with additional time, MORPH could
-      exceed a nine.
-    </p>
-    <a href="https://houseofsalisbury.com" target="_blank" rel="noopener">
-      HOUSE OF SALISBURY
-    </a>
   </div>
 
   <h2>05 — THE MAKERS BEHIND THE BOTTLE</h2>
+
   <div class="section-note">
-    The industrial and creative organizations behind much of the world's perfumery.
+    The industrial and creative organizations behind
+    much of the world's fragrance development.
     These are company profiles, not scored fragrance reviews.
   </div>
 
   <div class="makers">
+
     <div class="maker">
       <strong>GIVAUDAN</strong>
       Geneva, Switzerland<br>
       Founded 1895
     </div>
+
     <div class="maker">
       <strong>FIRMENICH</strong>
       Geneva, Switzerland<br>
       Founded 1895; now part of dsm-firmenich.
     </div>
+
     <div class="maker">
       <strong>IFF</strong>
       New York, USA<br>
-      International Flavors & Fragrances.
+      International Flavors &amp; Fragrances.
     </div>
+
     <div class="maker">
       <strong>SYMRISE</strong>
       Holzminden, Germany<br>
       Founded in 2003 through a merger.
     </div>
+
   </div>
+
 </section>
 
 <section>
-  <h2>THE SIGNIFICANCE OF THE SCORES</h2>
+
+  <h2>AN EDITORIAL POINT OF VIEW</h2>
 
   <p class="intro">
-    The Permanent's register offers a revealing snapshot
-    of one editor's approach to fragrance. Its scores are
-    not popularity rankings. They reflect the editor's
-    personal wearing experience and critical assessment.
-  </p>
-
-  <div class="editorial">
-    Creed Aventus leads the published register at 9.1.
-    Dior Homme Intense and Baccarat Rouge 540 follow at 9.0.
-    House of Salisbury's MORPH is rated 8.9, followed by
-    Loewe 7 Cobalt at 8.8 and Hermès Eau de Citron Noir at 8.7.
-  </div>
-
-  <p class="intro">
-    What makes the MORPH evaluation particularly notable
-    is that Ashby explicitly discusses the fragrance's
-    maceration state and still awards it 8.9.
-    It is an unusually encouraging assessment for a
-    young independent fragrance house.
+    The Permanent is built around a distinction
+    that is easy to overlook in modern fragrance:
+    reputation and personal experience are not
+    necessarily the same thing.
   </p>
 
   <p class="intro">
-    The register also makes room for disagreement.
-    Well-known heritage and designer fragrances receive
-    scores that may surprise their most loyal followers.
-    That willingness to distinguish reputation from
-    personal experience is central to the publication's
-    editorial identity.
+    Its register includes historic houses whose
+    influence on perfumery is unquestionable,
+    contemporary designer brands with enormous
+    commercial reach, and independent houses
+    still establishing their identities.
   </p>
+
+  <p class="intro">
+    The evaluations are not presented as universal
+    verdicts. They are the editor's assessments,
+    based on the fragrances he has worn and the
+    impressions they have left.
+  </p>
+
+  <p class="intro">
+    The result is a register that places different
+    generations and different kinds of fragrance
+    houses within the same editorial framework.
+  </p>
+
 </section>
 
 <section>
+
   <h2>WHAT LASTS MATTERS</h2>
 
   <p class="intro">
     The fragrance industry is constantly producing
-    something new. New launches, new bottles, new
-    campaigns and new claims about performance.
+    something new. New launches, new bottles,
+    new campaigns and new claims about performance.
   </p>
 
   <p class="intro">
@@ -493,11 +559,12 @@ footer strong {
   </p>
 
   <p class="intro">
-    The Permanent is an attempt to document that history
-    while it is still being written. Its register brings
-    together historic institutions, modern independent
-    houses and the makers responsible for the materials
-    and compositions that define the industry.
+    The Permanent is an attempt to document that
+    history while it is still being written.
+    Its register brings together historic institutions,
+    modern independent houses and the makers
+    responsible for the materials and compositions
+    that define the industry.
   </p>
 
   <div class="editorial">
@@ -505,19 +572,32 @@ footer strong {
     Others have to create them.
     The interesting ones do both.
   </div>
+
 </section>
+
+<p class="source-note">
+  Primary source: <a href="https://thepermanent.org/" target="_blank" rel="noopener">The Permanent — A Register of the Perfume Houses</a>.
+  Fragrance names and numerical evaluations are attributed
+  to the original publication. The register may change
+  as additional houses and reviews are published.
+</p>
 
 </main>
 
 <footer>
-  <strong>HOUSE OF SALISBURY</strong>
-  An Editorial Feature on Laurent Ashby & The Permanent
+
+  <a href="https://thepermanent.org/" target="_blank" rel="noopener">
+    THE PERMANENT — A REGISTER OF THE PERFUME HOUSES
+  </a>
+
   <br><br>
-  Source: <a href="https://thepermanent.org/" target="_blank" rel="noopener">The Permanent — A Register of the Perfume Houses</a>
-  <br>
-  Scores reproduced from the publication's live register.
+
+  An editorial profile of Laurent Ashby and his work.
+
   <br><br>
-  © 2026 House of Salisbury
+
+  © 2026
+
 </footer>
 
 </body>
